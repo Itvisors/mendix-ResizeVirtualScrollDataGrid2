@@ -16,6 +16,25 @@ public final class Microflows
 	private Microflows() {}
 
 	// These are the microflows for the Aiden_Interfaces module
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder aCT_CreateTestParametersBuilder(
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.ACT_CreateTestParameters");
+		builder = builder.withParam("Service", _service);
+		return builder;
+	}
+
+	public static void aCT_CreateTestParameters(
+		IContext context,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		aCT_CreateTestParametersBuilder(
+				_service
+			)
+			.execute(context);
+	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder aCT_Environment_NewHostBuilder(
 		aiden_interfaces.proxies.Environment _environment
 	)
@@ -185,6 +204,35 @@ public final class Microflows
 	)
 	{
 		aCT_SaveServiceBuilder(
+				_service
+			)
+			.execute(context);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder aCT_SynchroniseTestMicroflowListBuilder()
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.ACT_SynchroniseTestMicroflowList");
+		return builder;
+	}
+
+	public static void aCT_SynchroniseTestMicroflowList(IContext context)
+	{
+		aCT_SynchroniseTestMicroflowListBuilder().execute(context);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder aCT_TestServiceBuilder(
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.ACT_TestService");
+		builder = builder.withParam("Service", _service);
+		return builder;
+	}
+
+	public static void aCT_TestService(
+		IContext context,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		aCT_TestServiceBuilder(
 				_service
 			)
 			.execute(context);
@@ -417,6 +465,82 @@ public final class Microflows
 			.execute(context);
 		return (java.lang.Long) result;
 	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder dS_CheckAndCreateMicroflowBuilder(
+		aiden_maintenance.proxies.Microflow _microflow_NP,
+		java.util.List<aiden_interfaces.proxies.Microflow_DB> _microflow_DBList,
+		aiden_interfaces.proxies.Module_DB _module_DB,
+		aiden_interfaces.proxies.Mapping _mapping
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.DS_CheckAndCreateMicroflow");
+		builder = builder.withParam("Microflow_NP", _microflow_NP);
+		builder = builder.withParam("Microflow_DBList", _microflow_DBList);
+		builder = builder.withParam("Module_DB", _module_DB);
+		builder = builder.withParam("Mapping", _mapping);
+		return builder;
+	}
+
+	public static aiden_interfaces.proxies.Microflow_DB dS_CheckAndCreateMicroflow(
+		IContext context,
+		aiden_maintenance.proxies.Microflow _microflow_NP,
+		java.util.List<aiden_interfaces.proxies.Microflow_DB> _microflow_DBList,
+		aiden_interfaces.proxies.Module_DB _module_DB,
+		aiden_interfaces.proxies.Mapping _mapping
+	)
+	{
+		Object result = dS_CheckAndCreateMicroflowBuilder(
+				_microflow_NP,
+				_microflow_DBList,
+				_module_DB,
+				_mapping
+			)
+			.execute(context);
+		return result == null ? null : aiden_interfaces.proxies.Microflow_DB.initialize(context, (IMendixObject) result);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder dS_CheckAndCreateModuleBuilder(
+		aiden_maintenance.proxies.Microflow _microflow,
+		java.util.List<aiden_interfaces.proxies.Module_DB> _module_DBList
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.DS_CheckAndCreateModule");
+		builder = builder.withParam("Microflow", _microflow);
+		builder = builder.withParam("Module_DBList", _module_DBList);
+		return builder;
+	}
+
+	public static aiden_interfaces.proxies.Module_DB dS_CheckAndCreateModule(
+		IContext context,
+		aiden_maintenance.proxies.Microflow _microflow,
+		java.util.List<aiden_interfaces.proxies.Module_DB> _module_DBList
+	)
+	{
+		Object result = dS_CheckAndCreateModuleBuilder(
+				_microflow,
+				_module_DBList
+			)
+			.execute(context);
+		return result == null ? null : aiden_interfaces.proxies.Module_DB.initialize(context, (IMendixObject) result);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder dS_GetMicroFlowsBuilder(
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.DS_GetMicroFlows");
+		builder = builder.withParam("Service", _service);
+		return builder;
+	}
+
+	public static java.util.List<aiden_interfaces.proxies.Microflow_DB> dS_GetMicroFlows(
+		IContext context,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		Object result = dS_GetMicroFlowsBuilder(
+				_service
+			)
+			.execute(context);
+		return result == null ? null : com.mendix.utils.ListUtils.map((java.util.List<IMendixObject>) result, obj -> aiden_interfaces.proxies.Microflow_DB.initialize(context, obj));
+	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder dS_RetrieveMappingRecordBuilder()
 	{
 		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.DS_RetrieveMappingRecord");
@@ -448,28 +572,6 @@ public final class Microflows
 	public static java.lang.String mANN_Token_Cleanup(IContext context)
 	{
 		Object result = mANN_Token_CleanupBuilder().execute(context);
-		return (java.lang.String) result;
-	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder mANN_TransactionLog_CleanupBuilder()
-	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.MANN_TransactionLog_Cleanup");
-		return builder;
-	}
-
-	public static java.lang.String mANN_TransactionLog_Cleanup(IContext context)
-	{
-		Object result = mANN_TransactionLog_CleanupBuilder().execute(context);
-		return (java.lang.String) result;
-	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder mANN_TransactionLog_DeleteAllBuilder()
-	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.MANN_TransactionLog_DeleteAll");
-		return builder;
-	}
-
-	public static java.lang.String mANN_TransactionLog_DeleteAll(IContext context)
-	{
-		Object result = mANN_TransactionLog_DeleteAllBuilder().execute(context);
 		return (java.lang.String) result;
 	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder oCh_Host_DefaultLogRetentionDaysErrorBuilder(
@@ -640,6 +742,34 @@ public final class Microflows
 			)
 			.execute(context);
 	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_AzureMetric_CreateBasicElementBuilder(
+		aiden_interfaces.proxies.CommonMetricData _commonMetricData,
+		java.lang.String _applicationURL,
+		boolean _closeJSON
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_AzureMetric_CreateBasicElement");
+		builder = builder.withParam("CommonMetricData", _commonMetricData);
+		builder = builder.withParam("ApplicationURL", _applicationURL);
+		builder = builder.withParam("CloseJSON", _closeJSON);
+		return builder;
+	}
+
+	public static java.lang.String sUB_AzureMetric_CreateBasicElement(
+		IContext context,
+		aiden_interfaces.proxies.CommonMetricData _commonMetricData,
+		java.lang.String _applicationURL,
+		boolean _closeJSON
+	)
+	{
+		Object result = sUB_AzureMetric_CreateBasicElementBuilder(
+				_commonMetricData,
+				_applicationURL,
+				_closeJSON
+			)
+			.execute(context);
+		return (java.lang.String) result;
+	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_AzureMetric_GetQueryHelperBuilder()
 	{
 		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_AzureMetric_GetQueryHelper");
@@ -705,6 +835,52 @@ public final class Microflows
 			)
 			.execute(context);
 	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_AzureMetric_PostRequestBasicListBuilder(
+		java.util.List<aiden_interfaces.proxies.CommonMetricData> _commonMetricDataList,
+		aiden_interfaces.proxies.QueryHelper _queryHelperAzureMetrics
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_AzureMetric_PostRequestBasicList");
+		builder = builder.withParam("CommonMetricDataList", _commonMetricDataList);
+		builder = builder.withParam("QueryHelperAzureMetrics", _queryHelperAzureMetrics);
+		return builder;
+	}
+
+	public static void sUB_AzureMetric_PostRequestBasicList(
+		IContext context,
+		java.util.List<aiden_interfaces.proxies.CommonMetricData> _commonMetricDataList,
+		aiden_interfaces.proxies.QueryHelper _queryHelperAzureMetrics
+	)
+	{
+		sUB_AzureMetric_PostRequestBasicListBuilder(
+				_commonMetricDataList,
+				_queryHelperAzureMetrics
+			)
+			.execute(context);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_CheckParametersBuilder(
+		aiden_interfaces.proxies.Service _service,
+		aiden_interfaces.proxies.QueryHelper _queryHelper
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_CheckParameters");
+		builder = builder.withParam("Service", _service);
+		builder = builder.withParam("QueryHelper", _queryHelper);
+		return builder;
+	}
+
+	public static void sUB_CheckParameters(
+		IContext context,
+		aiden_interfaces.proxies.Service _service,
+		aiden_interfaces.proxies.QueryHelper _queryHelper
+	)
+	{
+		sUB_CheckParametersBuilder(
+				_service,
+				_queryHelper
+			)
+			.execute(context);
+	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_CheckSubscriptionKeyBuilder(
 		aiden_interfaces.proxies.Host _host,
 		java.lang.String _valueToCheck
@@ -766,6 +942,52 @@ public final class Microflows
 			)
 			.execute(context);
 	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_CreateParametersBuilder(
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_CreateParameters");
+		builder = builder.withParam("QueryHelper", _queryHelper);
+		builder = builder.withParam("Service", _service);
+		return builder;
+	}
+
+	public static void sUB_CreateParameters(
+		IContext context,
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		sUB_CreateParametersBuilder(
+				_queryHelper,
+				_service
+			)
+			.execute(context);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_CreateTestParamatersIfNeededBuilder(
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_CreateTestParamatersIfNeeded");
+		builder = builder.withParam("QueryHelper", _queryHelper);
+		builder = builder.withParam("Service", _service);
+		return builder;
+	}
+
+	public static void sUB_CreateTestParamatersIfNeeded(
+		IContext context,
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_interfaces.proxies.Service _service
+	)
+	{
+		sUB_CreateTestParamatersIfNeededBuilder(
+				_queryHelper,
+				_service
+			)
+			.execute(context);
+	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_EncryptValuesOnHostBuilder(
 		aiden_interfaces.proxies.Host _hosts
 	)
@@ -824,29 +1046,67 @@ public final class Microflows
 			.execute(context);
 		return (java.lang.String) result;
 	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_GenerateUrlAndAuthorizationStringBuilder(
-		java.lang.String _function,
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_GenerateQueryBuilder(
 		aiden_interfaces.proxies.QueryHelper _queryHelper
 	)
 	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_GenerateUrlAndAuthorizationString");
-		builder = builder.withParam("Function", _function);
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_GenerateQuery");
 		builder = builder.withParam("QueryHelper", _queryHelper);
+		return builder;
+	}
+
+	public static void sUB_GenerateQuery(
+		IContext context,
+		aiden_interfaces.proxies.QueryHelper _queryHelper
+	)
+	{
+		sUB_GenerateQueryBuilder(
+				_queryHelper
+			)
+			.execute(context);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_GenerateUrlAndAuthorizationStringBuilder(
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_log.proxies.TransactionLog _transactionLog_Parent,
+		aiden_log.proxies.Transaction _transaction,
+		java.lang.String _function
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_GenerateUrlAndAuthorizationString");
+		builder = builder.withParam("QueryHelper", _queryHelper);
+		builder = builder.withParam("TransactionLog_Parent", _transactionLog_Parent);
+		builder = builder.withParam("Transaction", _transaction);
+		builder = builder.withParam("Function", _function);
 		return builder;
 	}
 
 	public static aiden_interfaces.proxies.Service sUB_GenerateUrlAndAuthorizationString(
 		IContext context,
-		java.lang.String _function,
-		aiden_interfaces.proxies.QueryHelper _queryHelper
+		aiden_interfaces.proxies.QueryHelper _queryHelper,
+		aiden_log.proxies.TransactionLog _transactionLog_Parent,
+		aiden_log.proxies.Transaction _transaction,
+		java.lang.String _function
 	)
 	{
 		Object result = sUB_GenerateUrlAndAuthorizationStringBuilder(
-				_function,
-				_queryHelper
+				_queryHelper,
+				_transactionLog_Parent,
+				_transaction,
+				_function
 			)
 			.execute(context);
 		return result == null ? null : aiden_interfaces.proxies.Service.initialize(context, (IMendixObject) result);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_GetOrCreateMappingBuilder()
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_GetOrCreateMapping");
+		return builder;
+	}
+
+	public static aiden_interfaces.proxies.Mapping sUB_GetOrCreateMapping(IContext context)
+	{
+		Object result = sUB_GetOrCreateMappingBuilder().execute(context);
+		return result == null ? null : aiden_interfaces.proxies.Mapping.initialize(context, (IMendixObject) result);
 	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_Host_AutomaticTokenRequestBuilder()
 	{
@@ -881,6 +1141,29 @@ public final class Microflows
 			)
 			.execute(context);
 		return result == null ? null : aiden_interfaces.proxies.Token.initialize(context, (IMendixObject) result);
+	}
+	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_SynchronizeTestMicroflowsBuilder(
+		java.lang.String _prefix,
+		aiden_interfaces.proxies.Mapping _mapping
+	)
+	{
+		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_SynchronizeTestMicroflows");
+		builder = builder.withParam("Prefix", _prefix);
+		builder = builder.withParam("Mapping", _mapping);
+		return builder;
+	}
+
+	public static void sUB_SynchronizeTestMicroflows(
+		IContext context,
+		java.lang.String _prefix,
+		aiden_interfaces.proxies.Mapping _mapping
+	)
+	{
+		sUB_SynchronizeTestMicroflowsBuilder(
+				_prefix,
+				_mapping
+			)
+			.execute(context);
 	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_Token_CleanupBuilder()
 	{
@@ -926,7 +1209,7 @@ public final class Microflows
 	}
 	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_Token_PostAzureMetricBuilder(
 		boolean _logErrorIfNotConfigured,
-		aiden_interfaces.proxies.TransactionLog _transactionLog,
+		aiden_log.proxies.TransactionLog _transactionLog,
 		aiden_interfaces.proxies.Host _host,
 		aiden_interfaces.proxies.ENUM_Environment _environment,
 		aiden_interfaces.proxies.ENUM_MetricStatus _metricStatus
@@ -944,7 +1227,7 @@ public final class Microflows
 	public static void sUB_Token_PostAzureMetric(
 		IContext context,
 		boolean _logErrorIfNotConfigured,
-		aiden_interfaces.proxies.TransactionLog _transactionLog,
+		aiden_log.proxies.TransactionLog _transactionLog,
 		aiden_interfaces.proxies.Host _host,
 		aiden_interfaces.proxies.ENUM_Environment _environment,
 		aiden_interfaces.proxies.ENUM_MetricStatus _metricStatus
@@ -990,61 +1273,5 @@ public final class Microflows
 			)
 			.execute(context);
 		return result == null ? null : aiden_interfaces.proxies.Token.initialize(context, (IMendixObject) result);
-	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_TransactionLog_CleanupBuilder()
-	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_TransactionLog_Cleanup");
-		return builder;
-	}
-
-	public static void sUB_TransactionLog_Cleanup(IContext context)
-	{
-		sUB_TransactionLog_CleanupBuilder().execute(context);
-	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_TransactionLog_CleanupForServiceBuilder(
-		aiden_interfaces.proxies.Service _service,
-		aiden_interfaces.proxies.ENUM_Result _result,
-		java.lang.Long _retentionDays
-	)
-	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_TransactionLog_CleanupForService");
-		builder = builder.withParam("Service", _service);
-		builder = builder.withParam("Result", _result == null ? null : _result.name());
-		builder = builder.withParam("RetentionDays", _retentionDays);
-		return builder;
-	}
-
-	public static void sUB_TransactionLog_CleanupForService(
-		IContext context,
-		aiden_interfaces.proxies.Service _service,
-		aiden_interfaces.proxies.ENUM_Result _result,
-		java.lang.Long _retentionDays
-	)
-	{
-		sUB_TransactionLog_CleanupForServiceBuilder(
-				_service,
-				_result,
-				_retentionDays
-			)
-			.execute(context);
-	}
-	public static com.mendix.core.actionmanagement.MicroflowCallBuilder sUB_UpdateAndCommitTransactionBuilder(
-		aiden_interfaces.proxies.Transaction _transaction
-	)
-	{
-		com.mendix.core.actionmanagement.MicroflowCallBuilder builder = Core.microflowCall("Aiden_Interfaces.SUB_UpdateAndCommitTransaction");
-		builder = builder.withParam("Transaction", _transaction);
-		return builder;
-	}
-
-	public static void sUB_UpdateAndCommitTransaction(
-		IContext context,
-		aiden_interfaces.proxies.Transaction _transaction
-	)
-	{
-		sUB_UpdateAndCommitTransactionBuilder(
-				_transaction
-			)
-			.execute(context);
 	}
 }

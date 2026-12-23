@@ -1,0 +1,142 @@
+.maintenance{
+    .mx-listview-empty{
+        display: none;
+    }
+    .documentation{
+        display: block;
+        margin-bottom: 15px;
+    }
+    .result{
+        position: absolute;
+        margin-left: 5px;
+        ::before{
+            font-size: 22px;
+            }
+            &.red{
+                color: red;
+            }
+            &.green{
+                color: green;
+            }
+       }
+       .column-header{
+            .filter-container{
+                width: 150px !important;
+            }
+        }
+       
+    .header{
+        .mx-text{
+            color: var(--brand-primary, #{$brand-primary});
+            font-weight: bold;
+        }
+        border-bottom: 1px solid silver;   
+    }
+    .microflow-list{
+        .mx-button{
+            height: 30px;
+            width: 30px;
+            padding: 0px;
+            margin-top: 2px;
+            background-color: transparent;
+            &:hover{
+                color: red;
+            }
+        }
+        
+       .mx-link{
+        position: absolute;
+        padding-top: 5px;
+        margin-left: 5px;
+        ::before{
+            font-size: 22px;
+
+        }
+       }
+        .mx-image{
+            margin-top: 5px;
+        }
+        .mx-text{
+            display: block;
+            margin-top: 8px;
+            &.isdeleted{
+                text-decoration: line-through;
+            }
+        }
+        .microflow-line{
+            min-height: 33px;
+            border-bottom: 1px solid silver;
+            td{
+                padding-left: 5px;
+                padding-right: 5px;
+                border-right: 1px solid silver;
+                padding-top: 0px;
+                &:last-child{
+                    border-right: 0px;
+                }
+                &:first-child{
+                    border-right: 0px;
+                }
+            }
+            .mx-checkbox{
+                margin-top: 5px;
+                margin-bottom: 0px;
+                margin-left: 15px;
+            }
+        }
+    }
+
+    .run-details{
+        &.list{
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid silver;
+            tr{
+                td{
+                    padding: 8px 20px;
+                }
+            }
+            width: 800px;
+        }
+        &.single{
+            padding-top: 0px;
+        }
+        span{
+            margin: 0px !important;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .errormessage{
+            color: red;
+        }
+    }
+}
+
+
+
+.tr {
+    &.done {
+        .td {
+            background-color: rgb(80, 200, 120, 0.2);
+        }
+    }
+    &.running {
+        .td {
+            background-color: rgb(255, 165, 0, 0.2);
+        }
+    }
+    &.error {
+        .td {
+            background-color: rgb(250, 80, 083  , 0.2);
+        }
+        }
+    }
+
+
+.maintenance-progress{
+    position: absolute;
+    .progress{
+        height: 45px;
+        width: 450px;
+    }
+}

@@ -31,7 +31,14 @@ public class Service implements com.mendix.systemwideinterfaces.core.IEntityProx
 		Description("Description"),
 		LogRetentionDaysSuccess("LogRetentionDaysSuccess"),
 		LogRetentionDaysError("LogRetentionDaysError"),
-		Service_Host("Aiden_Interfaces.Service_Host");
+		TestParameterType("TestParameterType"),
+		TestMessage("TestMessage"),
+		LastRun("LastRun"),
+		Query("Query"),
+		Counter("Counter"),
+		Service_Host("Aiden_Interfaces.Service_Host"),
+		Service_Microflow_DB("Aiden_Interfaces.Service_Microflow_DB"),
+		Service_Module_DB("Aiden_Interfaces.Service_Module_DB");
 
 		private final java.lang.String metaName;
 
@@ -507,6 +514,204 @@ public class Service implements com.mendix.systemwideinterfaces.core.IEntityProx
 	}
 
 	/**
+	 * Get value of TestParameterType
+	 * @param testparametertype
+	 */
+	public final aiden_interfaces.proxies.ENUM_ParameterType getTestParameterType()
+	{
+		return getTestParameterType(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of TestParameterType
+	 */
+	public final aiden_interfaces.proxies.ENUM_ParameterType getTestParameterType(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		Object obj = getMendixObject().getValue(context, MemberNames.TestParameterType.toString());
+		if (obj == null) {
+			return null;
+		}
+		return aiden_interfaces.proxies.ENUM_ParameterType.valueOf((java.lang.String) obj);
+	}
+
+	/**
+	 * Set value of TestParameterType
+	 * @param testparametertype
+	 */
+	public final void setTestParameterType(aiden_interfaces.proxies.ENUM_ParameterType testparametertype)
+	{
+		setTestParameterType(getContext(), testparametertype);
+	}
+
+	/**
+	 * Set value of TestParameterType
+	 * @param context
+	 * @param testparametertype
+	 */
+	public final void setTestParameterType(com.mendix.systemwideinterfaces.core.IContext context, aiden_interfaces.proxies.ENUM_ParameterType testparametertype)
+	{
+		if (testparametertype != null) {
+			getMendixObject().setValue(context, MemberNames.TestParameterType.toString(), testparametertype.toString());
+		} else {
+			getMendixObject().setValue(context, MemberNames.TestParameterType.toString(), null);
+		}
+	}
+
+	/**
+	 * @return value of TestMessage
+	 */
+	public final java.lang.String getTestMessage()
+	{
+		return getTestMessage(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of TestMessage
+	 */
+	public final java.lang.String getTestMessage(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.TestMessage.toString());
+	}
+
+	/**
+	 * Set value of TestMessage
+	 * @param testmessage
+	 */
+	public final void setTestMessage(java.lang.String testmessage)
+	{
+		setTestMessage(getContext(), testmessage);
+	}
+
+	/**
+	 * Set value of TestMessage
+	 * @param context
+	 * @param testmessage
+	 */
+	public final void setTestMessage(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String testmessage)
+	{
+		getMendixObject().setValue(context, MemberNames.TestMessage.toString(), testmessage);
+	}
+
+	/**
+	 * Get value of LastRun
+	 * @param lastrun
+	 */
+	public final aiden_interfaces.proxies.ENUM_TestResult getLastRun()
+	{
+		return getLastRun(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of LastRun
+	 */
+	public final aiden_interfaces.proxies.ENUM_TestResult getLastRun(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		Object obj = getMendixObject().getValue(context, MemberNames.LastRun.toString());
+		if (obj == null) {
+			return null;
+		}
+		return aiden_interfaces.proxies.ENUM_TestResult.valueOf((java.lang.String) obj);
+	}
+
+	/**
+	 * Set value of LastRun
+	 * @param lastrun
+	 */
+	public final void setLastRun(aiden_interfaces.proxies.ENUM_TestResult lastrun)
+	{
+		setLastRun(getContext(), lastrun);
+	}
+
+	/**
+	 * Set value of LastRun
+	 * @param context
+	 * @param lastrun
+	 */
+	public final void setLastRun(com.mendix.systemwideinterfaces.core.IContext context, aiden_interfaces.proxies.ENUM_TestResult lastrun)
+	{
+		if (lastrun != null) {
+			getMendixObject().setValue(context, MemberNames.LastRun.toString(), lastrun.toString());
+		} else {
+			getMendixObject().setValue(context, MemberNames.LastRun.toString(), null);
+		}
+	}
+
+	/**
+	 * @return value of Query
+	 */
+	public final java.lang.String getQuery()
+	{
+		return getQuery(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Query
+	 */
+	public final java.lang.String getQuery(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.Query.toString());
+	}
+
+	/**
+	 * Set value of Query
+	 * @param query
+	 */
+	public final void setQuery(java.lang.String query)
+	{
+		setQuery(getContext(), query);
+	}
+
+	/**
+	 * Set value of Query
+	 * @param context
+	 * @param query
+	 */
+	public final void setQuery(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String query)
+	{
+		getMendixObject().setValue(context, MemberNames.Query.toString(), query);
+	}
+
+	/**
+	 * @return value of Counter
+	 */
+	public final java.lang.Integer getCounter()
+	{
+		return getCounter(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Counter
+	 */
+	public final java.lang.Integer getCounter(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.Integer) getMendixObject().getValue(context, MemberNames.Counter.toString());
+	}
+
+	/**
+	 * Set value of Counter
+	 * @param counter
+	 */
+	public final void setCounter(java.lang.Integer counter)
+	{
+		setCounter(getContext(), counter);
+	}
+
+	/**
+	 * Set value of Counter
+	 * @param context
+	 * @param counter
+	 */
+	public final void setCounter(com.mendix.systemwideinterfaces.core.IContext context, java.lang.Integer counter)
+	{
+		getMendixObject().setValue(context, MemberNames.Counter.toString(), counter);
+	}
+
+	/**
 	 * @throws com.mendix.core.CoreException
 	 * @return value of Service_Host
 	 */
@@ -556,6 +761,100 @@ public class Service implements com.mendix.systemwideinterfaces.core.IEntityProx
 			.collect(java.util.stream.Collectors.toList());
 		
 		getMendixObject().setValue(context, MemberNames.Service_Host.toString(), identifiers);
+	}
+
+	/**
+	 * @throws com.mendix.core.CoreException
+	 * @return value of Service_Microflow_DB
+	 */
+	public final aiden_interfaces.proxies.Microflow_DB getService_Microflow_DB() throws com.mendix.core.CoreException
+	{
+		return getService_Microflow_DB(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Service_Microflow_DB
+	 * @throws com.mendix.core.CoreException
+	 */
+	public final aiden_interfaces.proxies.Microflow_DB getService_Microflow_DB(com.mendix.systemwideinterfaces.core.IContext context) throws com.mendix.core.CoreException
+	{
+		aiden_interfaces.proxies.Microflow_DB result = null;
+		com.mendix.systemwideinterfaces.core.IMendixIdentifier identifier = getMendixObject().getValue(context, MemberNames.Service_Microflow_DB.toString());
+		if (identifier != null) {
+			result = aiden_interfaces.proxies.Microflow_DB.load(context, identifier);
+		}
+		return result;
+	}
+
+	/**
+	 * Set value of Service_Microflow_DB
+	 * @param service_microflow_db
+	 */
+	public final void setService_Microflow_DB(aiden_interfaces.proxies.Microflow_DB service_microflow_db)
+	{
+		setService_Microflow_DB(getContext(), service_microflow_db);
+	}
+
+	/**
+	 * Set value of Service_Microflow_DB
+	 * @param context
+	 * @param service_microflow_db
+	 */
+	public final void setService_Microflow_DB(com.mendix.systemwideinterfaces.core.IContext context, aiden_interfaces.proxies.Microflow_DB service_microflow_db)
+	{
+		if (service_microflow_db == null) {
+			getMendixObject().setValue(context, MemberNames.Service_Microflow_DB.toString(), null);
+		} else {
+			getMendixObject().setValue(context, MemberNames.Service_Microflow_DB.toString(), service_microflow_db.getMendixObject().getId());
+		}
+	}
+
+	/**
+	 * @throws com.mendix.core.CoreException
+	 * @return value of Service_Module_DB
+	 */
+	public final aiden_interfaces.proxies.Module_DB getService_Module_DB() throws com.mendix.core.CoreException
+	{
+		return getService_Module_DB(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Service_Module_DB
+	 * @throws com.mendix.core.CoreException
+	 */
+	public final aiden_interfaces.proxies.Module_DB getService_Module_DB(com.mendix.systemwideinterfaces.core.IContext context) throws com.mendix.core.CoreException
+	{
+		aiden_interfaces.proxies.Module_DB result = null;
+		com.mendix.systemwideinterfaces.core.IMendixIdentifier identifier = getMendixObject().getValue(context, MemberNames.Service_Module_DB.toString());
+		if (identifier != null) {
+			result = aiden_interfaces.proxies.Module_DB.load(context, identifier);
+		}
+		return result;
+	}
+
+	/**
+	 * Set value of Service_Module_DB
+	 * @param service_module_db
+	 */
+	public final void setService_Module_DB(aiden_interfaces.proxies.Module_DB service_module_db)
+	{
+		setService_Module_DB(getContext(), service_module_db);
+	}
+
+	/**
+	 * Set value of Service_Module_DB
+	 * @param context
+	 * @param service_module_db
+	 */
+	public final void setService_Module_DB(com.mendix.systemwideinterfaces.core.IContext context, aiden_interfaces.proxies.Module_DB service_module_db)
+	{
+		if (service_module_db == null) {
+			getMendixObject().setValue(context, MemberNames.Service_Module_DB.toString(), null);
+		} else {
+			getMendixObject().setValue(context, MemberNames.Service_Module_DB.toString(), service_module_db.getMendixObject().getId());
+		}
 	}
 
 	@java.lang.Override

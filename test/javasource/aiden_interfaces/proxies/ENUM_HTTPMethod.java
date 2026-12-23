@@ -6,13 +6,13 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_HTTPMethod
 {
-	POST("8a42c704-d7e4-4b29-965b-beb085877cd5"),
-	PATCH("00d85272-6949-4801-801a-0e88ef94a898"),
-	GET("7eda6d91-ee9c-45cf-a056-293ab2d064c4"),
-	HEAD("b7250345-7e3c-4040-ad97-ec1a52f74ca2"),
-	OPTIONS("8a207b21-bfdb-4bcd-815c-e44cd7dbf039"),
-	PUT("ca576d13-bcc4-4a31-9a37-6d959a3985c1"),
-	DELETE("349f1006-2176-4514-8bf1-bad63c45d0fa");
+	POST("69c52d0c-2291-47e4-9b2c-c304f535bc8d"),
+	PATCH("2ce6fbbe-f7b1-48f3-afef-1e3602986710"),
+	GET("fe0e86cd-d65d-4bd9-bea6-a413a2cdf880"),
+	HEAD("ef1be312-b715-483c-bd36-d90f2e1a1fcd"),
+	OPTIONS("6791aff6-1850-4a44-b117-1e1bdb7caacc"),
+	PUT("3fe29528-e8c1-4f8f-a6af-2545b7716f56"),
+	DELETE("2debccaa-d687-4c22-a7f1-fe84c61abaa9");
 
 	private final java.lang.String i18nCaptionKey;
 	

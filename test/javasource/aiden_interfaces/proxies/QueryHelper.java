@@ -21,9 +21,12 @@ public class QueryHelper implements com.mendix.systemwideinterfaces.core.IEntity
 	public enum MemberNames
 	{
 		Query("Query"),
+		QueryToUse("QueryToUse"),
+		QueryToLog("QueryToLog"),
 		FilterUsed("FilterUsed"),
 		AuthorizationString("AuthorizationString"),
 		BaseUrl("BaseUrl"),
+		HasNext("HasNext"),
 		HostName("HostName"),
 		CSRFToken("CSRFToken"),
 		Cookie("Cookie"),
@@ -36,6 +39,10 @@ public class QueryHelper implements com.mendix.systemwideinterfaces.core.IEntity
 		SelectUsed("SelectUsed"),
 		Environment("Environment"),
 		OAuthAccessToken("OAuthAccessToken"),
+		Batch("Batch"),
+		Function("Function"),
+		Test("Test"),
+		TestMessage("TestMessage"),
 		QueryHelper_Environment("Aiden_Interfaces.QueryHelper_Environment"),
 		QueryHelper_Host("Aiden_Interfaces.QueryHelper_Host"),
 		QueryHelper_Service("Aiden_Interfaces.QueryHelper_Service"),
@@ -125,6 +132,78 @@ public class QueryHelper implements com.mendix.systemwideinterfaces.core.IEntity
 	public final void setQuery(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String query)
 	{
 		getMendixObject().setValue(context, MemberNames.Query.toString(), query);
+	}
+
+	/**
+	 * @return value of QueryToUse
+	 */
+	public final java.lang.String getQueryToUse()
+	{
+		return getQueryToUse(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of QueryToUse
+	 */
+	public final java.lang.String getQueryToUse(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.QueryToUse.toString());
+	}
+
+	/**
+	 * Set value of QueryToUse
+	 * @param querytouse
+	 */
+	public final void setQueryToUse(java.lang.String querytouse)
+	{
+		setQueryToUse(getContext(), querytouse);
+	}
+
+	/**
+	 * Set value of QueryToUse
+	 * @param context
+	 * @param querytouse
+	 */
+	public final void setQueryToUse(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String querytouse)
+	{
+		getMendixObject().setValue(context, MemberNames.QueryToUse.toString(), querytouse);
+	}
+
+	/**
+	 * @return value of QueryToLog
+	 */
+	public final java.lang.String getQueryToLog()
+	{
+		return getQueryToLog(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of QueryToLog
+	 */
+	public final java.lang.String getQueryToLog(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.QueryToLog.toString());
+	}
+
+	/**
+	 * Set value of QueryToLog
+	 * @param querytolog
+	 */
+	public final void setQueryToLog(java.lang.String querytolog)
+	{
+		setQueryToLog(getContext(), querytolog);
+	}
+
+	/**
+	 * Set value of QueryToLog
+	 * @param context
+	 * @param querytolog
+	 */
+	public final void setQueryToLog(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String querytolog)
+	{
+		getMendixObject().setValue(context, MemberNames.QueryToLog.toString(), querytolog);
 	}
 
 	/**
@@ -233,6 +312,42 @@ public class QueryHelper implements com.mendix.systemwideinterfaces.core.IEntity
 	public final void setBaseUrl(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String baseurl)
 	{
 		getMendixObject().setValue(context, MemberNames.BaseUrl.toString(), baseurl);
+	}
+
+	/**
+	 * @return value of HasNext
+	 */
+	public final java.lang.Boolean getHasNext()
+	{
+		return getHasNext(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of HasNext
+	 */
+	public final java.lang.Boolean getHasNext(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.Boolean) getMendixObject().getValue(context, MemberNames.HasNext.toString());
+	}
+
+	/**
+	 * Set value of HasNext
+	 * @param hasnext
+	 */
+	public final void setHasNext(java.lang.Boolean hasnext)
+	{
+		setHasNext(getContext(), hasnext);
+	}
+
+	/**
+	 * Set value of HasNext
+	 * @param context
+	 * @param hasnext
+	 */
+	public final void setHasNext(com.mendix.systemwideinterfaces.core.IContext context, java.lang.Boolean hasnext)
+	{
+		getMendixObject().setValue(context, MemberNames.HasNext.toString(), hasnext);
 	}
 
 	/**
@@ -674,6 +789,150 @@ public class QueryHelper implements com.mendix.systemwideinterfaces.core.IEntity
 	public final void setOAuthAccessToken(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String oauthaccesstoken)
 	{
 		getMendixObject().setValue(context, MemberNames.OAuthAccessToken.toString(), oauthaccesstoken);
+	}
+
+	/**
+	 * @return value of Batch
+	 */
+	public final java.lang.Integer getBatch()
+	{
+		return getBatch(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Batch
+	 */
+	public final java.lang.Integer getBatch(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.Integer) getMendixObject().getValue(context, MemberNames.Batch.toString());
+	}
+
+	/**
+	 * Set value of Batch
+	 * @param batch
+	 */
+	public final void setBatch(java.lang.Integer batch)
+	{
+		setBatch(getContext(), batch);
+	}
+
+	/**
+	 * Set value of Batch
+	 * @param context
+	 * @param batch
+	 */
+	public final void setBatch(com.mendix.systemwideinterfaces.core.IContext context, java.lang.Integer batch)
+	{
+		getMendixObject().setValue(context, MemberNames.Batch.toString(), batch);
+	}
+
+	/**
+	 * @return value of Function
+	 */
+	public final java.lang.String getFunction()
+	{
+		return getFunction(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Function
+	 */
+	public final java.lang.String getFunction(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.Function.toString());
+	}
+
+	/**
+	 * Set value of Function
+	 * @param function
+	 */
+	public final void setFunction(java.lang.String function)
+	{
+		setFunction(getContext(), function);
+	}
+
+	/**
+	 * Set value of Function
+	 * @param context
+	 * @param function
+	 */
+	public final void setFunction(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String function)
+	{
+		getMendixObject().setValue(context, MemberNames.Function.toString(), function);
+	}
+
+	/**
+	 * @return value of Test
+	 */
+	public final java.lang.Boolean getTest()
+	{
+		return getTest(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of Test
+	 */
+	public final java.lang.Boolean getTest(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.Boolean) getMendixObject().getValue(context, MemberNames.Test.toString());
+	}
+
+	/**
+	 * Set value of Test
+	 * @param test
+	 */
+	public final void setTest(java.lang.Boolean test)
+	{
+		setTest(getContext(), test);
+	}
+
+	/**
+	 * Set value of Test
+	 * @param context
+	 * @param test
+	 */
+	public final void setTest(com.mendix.systemwideinterfaces.core.IContext context, java.lang.Boolean test)
+	{
+		getMendixObject().setValue(context, MemberNames.Test.toString(), test);
+	}
+
+	/**
+	 * @return value of TestMessage
+	 */
+	public final java.lang.String getTestMessage()
+	{
+		return getTestMessage(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of TestMessage
+	 */
+	public final java.lang.String getTestMessage(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.TestMessage.toString());
+	}
+
+	/**
+	 * Set value of TestMessage
+	 * @param testmessage
+	 */
+	public final void setTestMessage(java.lang.String testmessage)
+	{
+		setTestMessage(getContext(), testmessage);
+	}
+
+	/**
+	 * Set value of TestMessage
+	 * @param context
+	 * @param testmessage
+	 */
+	public final void setTestMessage(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String testmessage)
+	{
+		getMendixObject().setValue(context, MemberNames.TestMessage.toString(), testmessage);
 	}
 
 	/**

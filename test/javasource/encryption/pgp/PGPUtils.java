@@ -284,7 +284,7 @@ public class PGPUtils {
 
         comData.close();
 
-        BcPGPDataEncryptorBuilder dataEncryptor = new BcPGPDataEncryptorBuilder(PGPEncryptedData.TRIPLE_DES);
+        BcPGPDataEncryptorBuilder dataEncryptor = new BcPGPDataEncryptorBuilder(PGPEncryptedData.AES_256);
         dataEncryptor.setWithIntegrityPacket(withIntegrityCheck);
         dataEncryptor.setSecureRandom(new SecureRandom());
 
@@ -324,7 +324,7 @@ public class PGPUtils {
             out = new ArmoredOutputStream(out);
         }
 
-        BcPGPDataEncryptorBuilder dataEncryptor = new BcPGPDataEncryptorBuilder(PGPEncryptedData.TRIPLE_DES);
+        BcPGPDataEncryptorBuilder dataEncryptor = new BcPGPDataEncryptorBuilder(PGPEncryptedData.AES_256);
         dataEncryptor.setWithIntegrityPacket(withIntegrityCheck);
         dataEncryptor.setSecureRandom(new SecureRandom());
 
@@ -341,7 +341,7 @@ public class PGPUtils {
         PGPPrivateKey privateKey = findPrivateKey(secretKey, password.toCharArray());
 
         PGPContentSignerBuilder signerBuilder = new BcPGPContentSignerBuilder(secretKey.getPublicKey().getAlgorithm(),
-                HashAlgorithmTags.SHA1);
+                HashAlgorithmTags.SHA256);
 
         PGPSignatureGenerator signatureGenerator = new PGPSignatureGenerator(signerBuilder);
         signatureGenerator.init(PGPSignature.BINARY_DOCUMENT, privateKey);

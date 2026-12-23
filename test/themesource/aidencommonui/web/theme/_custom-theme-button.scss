@@ -1,13 +1,49 @@
+// Transparent button: background and border removed, link hover color.
+// Placeholder, so the design property class and the theme switcher share one definition.
+%btn-no-background {
+    background-color: transparent;
+    border: none;
+    &:hover {
+        background-color: transparent;
+        border: none;
+        color: var(--link-hover-color);
+    }
+}
+
+// Design property "Custom styles (Aiden) > Transparent"
 button.btn.btn-no-background,
 button.btn.btn-no-background:focus,
 button.btn.btn-no-background:visited,
 button.btn.btn-no-background:any-link,
 button.btn.btn-no-background:active {
+    @extend %btn-no-background;
+}
+
+// Theme switcher buttons (AidenCommonUI.SNIP_ThemeSwitcher), generic look:
+// the same as the Atlas classes "btn-style-icon btn-no-background".
+//   .theme-switcher-button        both buttons
+//   .theme-switcher-button-dark   "switch to dark", shown in light mode
+//   .theme-switcher-button-light  "switch to light", shown in dark mode
+// Atlas Core is a separate Sass module (@use in the generated deployment/sass/main.scss), so @extend
+// cannot reach .btn-style-icon, and Atlas has no mixin for it. The icon-button properties below
+// therefore mirror atlas_core/web/core/helpers/_button.scss (.btn-style-icon and .btn-icon).
+// A theme can restyle the buttons on the same selector, see AidenTheme_Web core/_theme-switcher.scss.
+.btn.theme-switcher-button {
+    @extend %btn-no-background;
+    display: flex;
+    padding: 12px;
+    font-size: x-large;
+    border-radius: 100%;
+
+    &:active,
+    &.active {
         background-color: transparent;
-    border: none;
-    &:hover {
-        background-color: transparent;
-        border: none;
-        color: $link-hover-color;
+    }
+
+    & > img,
+    & > .glyphicon,
+    & > .mx-icon-lined,
+    & > .mx-icon-filled {
+        margin: 0;
     }
 }

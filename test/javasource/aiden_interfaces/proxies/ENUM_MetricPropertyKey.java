@@ -6,13 +6,13 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_MetricPropertyKey
 {
-	otherSystem("c54d01ab-be74-46e0-b0d4-30677df8c28a"),
-	interfaceName("7bfb6441-6047-4c74-83f9-7ec2ebfbd40e"),
-	syncType("d0547cc8-5820-42e6-8967-cb8cff8740cc"),
-	functionName("e94d3eb8-61d3-4df0-86bd-edceb7a41d61"),
-	status("0bb53093-2022-4f6e-94f9-21280bfb7bee"),
-	environment("3b2cc18f-4425-4d07-be95-6810dcf7faa3"),
-	applicationName("c15cfd9d-77fd-434c-8f48-23cfba0f2c2d");
+	otherSystem("6932fa85-4082-457a-a918-9397b5972122"),
+	interfaceName("f0924620-8905-4cda-b82f-f2463173ee6a"),
+	syncType("b45e68cb-2023-46d6-8b34-2c94b3a3d9b0"),
+	functionName("404c45e4-8084-451d-91d6-f68a2c693a04"),
+	status("0e34e974-6c57-484d-a3d3-a73be2efecbd"),
+	environment("1d543e7c-7bbd-41fa-9467-83dd49a95bf4"),
+	applicationName("a71f3e09-18c9-4a9f-8820-ffa51d3c360e");
 
 	private final java.lang.String i18nCaptionKey;
 	

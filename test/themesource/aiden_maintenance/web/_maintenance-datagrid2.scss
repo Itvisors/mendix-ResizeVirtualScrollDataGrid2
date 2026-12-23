@@ -1,0 +1,110 @@
+.maintenance-datagrid2 {
+    .table {
+        background: transparentize($color: white, $amount: 0.5);
+    }
+
+    .widget-datagrid-content {
+        overflow-y: unset;
+    }
+
+    .td {
+        max-height: 55px;
+        height: 55px;
+        padding: 0px 0px 0px 12px;
+
+        span {
+            margin: 8px;
+        }
+
+    }
+
+    &.small-rows {
+        .td {
+            max-height: 55px;
+            padding: 0px 0px 0px 12px !important;
+            span {
+                margin: 8px;
+            }
+        }
+    }
+
+    .td-custom-content {
+        .btn-lg {
+            margin: 0px 8px;
+            font-size: 20px;
+        }
+
+        .mx-icon-lined {
+            &::before {
+                font-size: 20px;
+            }
+        }
+    }
+
+    .hideline{
+        .td{
+            height: 0px;
+            visibility: collapse;
+        }
+
+    }
+
+    .appear {
+        .td{
+            transition-duration: 1s;
+            animation: ShowLine 2s 1 linear;
+            transform-origin: top;
+        }
+    }
+
+    .disappear {
+        .td {
+            -webkit-transition: max-height 1.5s;
+            -moz-transition: max-height 1.5s;
+            -ms-transition: max-height 1.5s;
+            -o-transition: max-height 1.5s;
+            transition: max-height 1.5s;
+            overflow: hidden;
+            max-height: 0;
+        }
+    }
+
+    .actionbuttons {
+        width: 100%;
+        display: flex;
+        margin-bottom: 4px;
+
+        .mx-button {
+            border: 1px solid var(--brand-primary, #{$brand-primary});
+            background: transparent;
+            margin-left: 4px;
+            height: 38px;
+            width: 38px;
+            padding: 0;
+            color: var(--brand-primary, #{$brand-primary});
+            font-size: 20px;
+        }
+    }
+
+    .pagination-bar {
+        width: max-content;
+        float: right;
+        margin: 0px 16px 4px 0px;
+
+        .pagination-button {
+            border: 1px solid var(--brand-primary, #{$brand-primary});
+            width: 38px;
+            height: 38px;
+            margin-left: 4px;
+            padding: 0px 0px 4px 0px;
+            color: var(--brand-primary, #{$brand-primary});
+        }
+    }
+
+    .column-selector-button {
+        width: 38px !important;
+        height: 38px !important;
+        margin-bottom: -3px !important;
+        border: 1px solid var(--brand-primary, #{$brand-primary});
+    }
+}

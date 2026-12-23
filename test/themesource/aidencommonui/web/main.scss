@@ -1,4 +1,5 @@
-@import '../../../theme/web/custom-variables';
+// AidenCommonUI - reusable module, Atlas 4 (CSS variables).
+// Do not import theme/web/custom-variables here: it emits :root blocks and would duplicate them.
 
 @import './theme/custom-variables';
 @import './theme/custom-theme-button';
@@ -7,4 +8,3 @@
 @import './theme/custom-theme-datagrid2';
 @import './theme/custom-theme-gallery';
 @import './theme/custom-theme-overrules';
-

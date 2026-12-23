@@ -11,8 +11,10 @@ public class UserActionsRegistrar
   public void registerActions(IActionRegistrator registrator)
   {
     registrator.registerUserAction(aiden_interfaces.actions.CallWebService.class);
+    registrator.registerUserAction(aiden_interfaces.actions.JA_CallMicroflowByName.class);
     registrator.registerUserAction(aiden_interfaces.actions.SplitJsonArray.class);
     registrator.registerUserAction(aiden_interfaces.actions.SplitWebServiceListResponse.class);
+    registrator.registerUserAction(aiden_maintenance.actions.ListMicroflows.class);
     registrator.registerUserAction(communitycommons.actions.Base64Decode.class);
     registrator.registerUserAction(communitycommons.actions.Base64DecodeToFile.class);
     registrator.registerUserAction(communitycommons.actions.Base64Encode.class);

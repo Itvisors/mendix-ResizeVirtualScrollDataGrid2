@@ -1,0 +1,45 @@
+// Dark theme (Mendix Atlas 4 class 'theme-dark' on the html element) for the Interfaces styles.
+// Only Atlas CSS variables are used, so the colours follow the Mendix defaults. The light styles stay untouched.
+// The prefix :root.theme-dark gives these rules a higher specificity than the light rules.
+
+:root.theme-dark {
+    .aiden-jsonviewer {
+        border-color: var(--border-color-default);
+
+        // Hashed class names of the JSON view widget: update them when the widget is updated.
+        ._oLqym,
+        ._3uHL6 {
+            color: var(--font-color-default);
+        }
+
+        ._2bkNM {
+            color: var(--font-color-default);
+            background-color: var(--bg-color-secondary);
+
+            ._vGjyY {
+                color: var(--brand-success);
+            }
+
+            ._3zQKs {
+                color: var(--brand-warning);
+            }
+        }
+    }
+
+    .testbutton {
+        &.error {
+            color: var(--brand-danger);
+            background: linear-gradient(45deg, var(--brand-danger) 25%, var(--bg-color-secondary) 25%);
+        }
+
+        &.ok {
+            color: var(--brand-success);
+            background: linear-gradient(45deg, var(--brand-success) 25%, var(--bg-color-secondary) 25%);
+        }
+
+        &.warning {
+            color: var(--brand-warning);
+            background: linear-gradient(45deg, var(--brand-warning) 25%, var(--bg-color-secondary) 25%);
+        }
+    }
+}

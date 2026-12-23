@@ -1,0 +1,16 @@
+.testbutton{
+    &.error{
+        color: #FF0000;
+        background: linear-gradient(45deg, rgba(255 , 0, 0, 1) 25%, rgba(255, 255, 255, 1) 25%);
+    }
+    &.ok{
+        color: #009600;
+        background: linear-gradient(45deg, rgba(0, 150, 0, 1) 25%, rgba(255, 255, 255, 1) 25%);
+
+    }
+    &.warning{
+        color: #FFAA33;
+        background: linear-gradient(45deg, rgba(255, 170, 51, 1) 25%, rgba(255, 255, 255, 1) 25%);
+
+    }
+}

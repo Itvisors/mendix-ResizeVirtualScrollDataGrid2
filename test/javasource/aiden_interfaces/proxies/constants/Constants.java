@@ -34,4 +34,14 @@ public final class Constants
 	{
 		return (java.lang.String)Core.getConfiguration().getConstantValue("Aiden_Interfaces.LOGNODE_OAUTH_TOKEN");
 	}
+
+	public static java.lang.String getPrefix_Interface()
+	{
+		return (java.lang.String)Core.getConfiguration().getConstantValue("Aiden_Interfaces.Prefix_Interface");
+	}
+
+	public static java.lang.String getPrefix_TestMicroflows()
+	{
+		return (java.lang.String)Core.getConfiguration().getConstantValue("Aiden_Interfaces.Prefix_TestMicroflows");
+	}
 }

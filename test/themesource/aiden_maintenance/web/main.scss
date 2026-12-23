@@ -1,0 +1,9 @@
+@import '../../../theme/web/custom-variables';
+
+// Colours use the CSS variables (Atlas 4) with the Sass variables as fallback (Atlas 3).
+// Default for apps whose custom variables do not define $brand-primary (Atlas Core default).
+$brand-primary: #264ae5 !default;
+
+@import 'maintenance';
+@import 'maintenance-datagrid2';
+@import 'dark';

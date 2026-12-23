@@ -6,9 +6,9 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_MetricName
 {
-	dataFetchDurationMs("78d307af-c1ea-4cac-bb6e-56f680cc986a"),
-	recordsFetchedCount("598177b8-79c7-4a94-8961-9fe702e9b68f"),
-	lastDataFetch("08143557-f4ef-44b9-bde5-f7086e5a2eb8");
+	dataFetchDurationMs("a49d47ee-1189-4292-9d84-79f74990e86a"),
+	recordsFetchedCount("be8a3b92-d29e-42f4-a4e3-cf6b5f0c0b78"),
+	lastDataFetch("f87db543-bcdd-4404-8ab0-fe016130f2ce");
 
 	private final java.lang.String i18nCaptionKey;
 	

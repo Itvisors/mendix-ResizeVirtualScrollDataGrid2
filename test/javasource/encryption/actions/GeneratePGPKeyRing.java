@@ -165,7 +165,6 @@ public class GeneratePGPKeyRing extends UserAction<java.lang.Boolean>
 		signhashgen.setPreferredHashAlgorithms
 				(false, new int[] {
 						HashAlgorithmTags.SHA256,
-						HashAlgorithmTags.SHA1,
 						HashAlgorithmTags.SHA384,
 						HashAlgorithmTags.SHA512,
 						HashAlgorithmTags.SHA224,
@@ -190,7 +189,7 @@ public class GeneratePGPKeyRing extends UserAction<java.lang.Boolean>
 		PGPKeyRingGenerator keyRingGen =
 				new PGPKeyRingGenerator(PGPSignature.POSITIVE_CERTIFICATION, rsakp_sign,
 						id, sha1Calc, signhashgen.generate(), null,
-						new BcPGPContentSignerBuilder(rsakp_sign.getPublicKey().getAlgorithm(), HashAlgorithmTags.SHA1), pske);
+						new BcPGPContentSignerBuilder(rsakp_sign.getPublicKey().getAlgorithm(), HashAlgorithmTags.SHA256), pske);
 
 		// Add our encryption subkey, together with its signature.
 		keyRingGen.addSubKey(rsakp_enc, enchashgen.generate(), null);

@@ -6,8 +6,8 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_MetricSyncType
 {
-	Full("968810bc-1ff0-4e06-a8e7-199f91501842"),
-	Delta("a9c95adf-5edd-46bc-acf5-63caec43b22d");
+	Full("bd5c6666-3f15-4611-a27b-681a4539b0b0"),
+	Delta("c0bd654a-a816-4966-92bd-47f06e6d4a74");
 
 	private final java.lang.String i18nCaptionKey;
 	

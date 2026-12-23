@@ -6,8 +6,8 @@ package encryption.proxies;
 
 public enum CertificateType
 {
-	PublicKey("7b46b959-e3fb-4503-928c-764d13088de5"),
-	PrivateKey("07c34332-907e-475e-b145-15022467aab3");
+	PublicKey("6141828f-c779-4e6a-9858-a6dde428bcba"),
+	PrivateKey("25d898a2-5656-48b1-972e-788f139512ea");
 
 	private final java.lang.String i18nCaptionKey;
 	

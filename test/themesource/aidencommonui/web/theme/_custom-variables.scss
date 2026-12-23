@@ -1,35 +1,58 @@
+//**************************************************************************************
+//
+// Configuration variables (CSS variables, Atlas 4)
+//
+// Defaults are declared in :where(:root), which has specificity 0. Any :root override,
+// for example in theme/web/custom-variables.scss or in a theme module, always wins,
+// regardless of the order in which modules are compiled.
+//
+//**************************************************************************************
+
+:where(:root) {
+    // Datagrid 2
+    --datagrid2-spacing: var(--spacing-smaller);
+    --datagrid2-inactive-inline-rowbutton-color: transparent;
+
+    // Dashboard tiles
+    --dashboard-tile-width: 200px;
+    --dashboard-tile-height: 160px;
+    --dashboard-tile-padding-top: 20px;
+    --dashboard-tile-padding-bottom: 4px;
+    --dashboard-tile-margin-right: var(--spacing-medium);
+    --dashboard-tile-margin-bottom: var(--spacing-medium);
+    --dashboard-tile-border-width: 3px;
+    --dashboard-tile-border-color: var(--border-color-default);
+    --dashboard-tile-border-radius: 10px;
+    --dashboard-tile-background-color: var(--bg-color-secondary);
+    --dashboard-tile-hover-color: #d7e1f5; // --btn-default-bg-hover is too dark in Aiden style but probably fine in other styles.
+    --dashboard-tile-button-font-size: 65px;
+    --dashboard-tile-badge-font-size: 65px;
+    --dashboard-tile-caption-font-size: 15px;
+}
+
+// Dark theme (Mendix Atlas 4 class on the html element). :where keeps specificity 0, like the defaults above.
+// The light value (#d7e1f5) is too bright on the dark card background.
+:where(:root.theme-dark) {
+    --dashboard-tile-hover-color: color-mix(in srgb, var(--bg-color-secondary), var(--color-contrast) 12%);
+
+    // Data Grid 2 selected row (selection method click). Atlas does not define this variable, so the widget falls back to
+    // a fixed light blue (#e6eaff), which is unreadable with the light text of the dark theme.
+    --grid-selected-row-background: var(--brand-primary-200);
+
+}
+
+// Row hover in grids (Atlas gray shade, derived from the dark base colour). :root defines --grid-bg-hover as a fixed light grey (#f6f7f9), which has specificity 0,1,0,
+// so this override needs :root.theme-dark (0,2,0) instead of :where.
+:root.theme-dark {
+    --grid-bg-hover: var(--gray-200);
+}
 
 
 //**************************************************************************************
 //
-// Configuration variables
-//
-//**************************************************************************************
-
-// Datagrid 2 
-$datagrid2-spacing: $spacing-smaller !default;
-$datagrid2-inactive-inline-rowbutton-color: transparent !default;
-
-// Dashboard tiles
-$dashboard-tile-width: 200px !default;
-$dashboard-tile-height: 160px !default;
-$dashboard-tile-padding-top: 20px !default;
-$dashboard-tile-padding-bottom: 4px !default;
-$dashboard-tile-margin-right: $spacing-medium !default;
-$dashboard-tile-margin-bottom: $spacing-medium !default;
-$dashboard-tile-border-width: 3px !default;
-$dashboard-tile-border-color: $border-color-default !default;
-$dashboard-tile-border-radius: 10px !default;
-$dashboard-tile-background-color: $bg-color-secondary !default;
-$dashboard-tile-hover-color: #d7e1f5 !default; // $btn-default-bg-hover is too dark in Aiden style but probably fine in other styles.
-$dashboard-tile-button-font-size: 65px !default;
-$dashboard-tile-badge-font-size: 65px !default;
-$dashboard-tile-caption-font-size: 15px !default;
-
-
-//**************************************************************************************
-//
-// Exclusion variables similar to how Atlas manages this
+// Exclusion variables similar to how Atlas manages this.
+// These are compile-time switches (used in @if) and therefore remain Sass variables.
+// Override them in theme/web/custom-variables.scss.
 //
 //**************************************************************************************
 

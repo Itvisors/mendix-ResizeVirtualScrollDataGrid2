@@ -6,9 +6,9 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_ServiceType
 {
-	Rest("a639d045-61e3-48ca-a1ed-d0e76adf3990"),
-	Soap("2bca5a11-cb4f-4fb3-81a2-055e5f01c474"),
-	OData("942c2e93-c575-4c20-b94c-26328613fc8c");
+	Rest("e3a60f94-3989-474d-bc08-27bcaa8165c2"),
+	Soap("d58d0751-fe24-42a3-b4dd-b68f59dce3ac"),
+	OData("87cc3805-c870-41f9-bdd8-58f865d26ac5");
 
 	private final java.lang.String i18nCaptionKey;
 	

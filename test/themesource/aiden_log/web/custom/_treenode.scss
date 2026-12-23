@@ -1,0 +1,39 @@
+.treenodecontainer {
+    margin-top: 40px;
+    background-color: white;
+
+    .row {
+        border-bottom: 1px solid lightgray;
+    }
+
+    .mx-layoutgrid>.row {
+        background-color: white;
+        height: 53px;
+        padding-top: 16px;
+        padding-left: 8px;
+    }
+
+    .widget-tree-node-body{
+        margin-left: 11px;
+    }
+
+
+
+    .widget-tree-node .widget-tree-node-branch-header-icon-container {
+        width: 35px;
+        padding:8px;
+    }
+
+    .widget-tree-node-branch-header {
+        padding: 0px !important;
+        background: white;
+
+        .mx-text {
+            font-family: 'Poppins', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 14px;
+        }
+    }
+    .widget-tree-node-branch-header-value{
+        //padding-left: 22px;
+    }
+}

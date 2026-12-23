@@ -6,11 +6,11 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_Authentication_Host
 {
-	Username_Password("6d9d91b9-925f-4bef-a029-6a43849045bc"),
-	Subscription_Key("a79ba691-f5a3-4afa-8e3b-c0d2062a9940"),
-	User_Service_Settings("4ea27f52-567e-4911-bb2c-cfce32ec8cea"),
-	OAuth("4df2c708-fed0-4c30-9e7a-b638167d9675"),
-	Open("b2a6373e-8de9-41e5-b21d-a5d8a4711569");
+	Username_Password("ec54ae79-f999-451d-a0d8-f4ca98f60a91"),
+	Subscription_Key("8b358187-4357-492b-be72-addcb6dec4c8"),
+	User_Service_Settings("fe20685e-0fcc-4114-8faf-425a4fad5eec"),
+	OAuth("9b7d6ec1-acda-4058-8f0d-96eb203b7561"),
+	Open("c8605244-1bb6-4f5c-9ab2-8cfd9a71111e");
 
 	private final java.lang.String i18nCaptionKey;
 	

@@ -1,0 +1,50 @@
+// Dark theme (Mendix Atlas 4 class 'theme-dark' on the html element) for the Maintenance styles.
+// Only Atlas CSS variables are used, so the colours follow the Mendix defaults. The light styles stay untouched.
+// The prefix :root.theme-dark gives these rules a higher specificity than the light rules.
+
+:root.theme-dark {
+    .maintenance {
+        .result {
+            &.red {
+                color: var(--brand-danger);
+            }
+
+            &.green {
+                color: var(--brand-success);
+            }
+        }
+
+        .header {
+            border-bottom-color: var(--border-color-default);
+        }
+
+        .microflow-list {
+            .mx-button:hover {
+                color: var(--brand-danger);
+            }
+
+            .microflow-line {
+                border-bottom-color: var(--border-color-default);
+
+                td {
+                    border-right-color: var(--border-color-default);
+                }
+            }
+        }
+
+        .run-details {
+            &.list {
+                border-top-color: var(--border-color-default);
+            }
+
+            .errormessage {
+                color: var(--brand-danger);
+            }
+        }
+    }
+
+    // Light: white at 50% opacity. Dark: the card colour at 50% opacity.
+    .maintenance-datagrid2 .table {
+        background: color-mix(in srgb, var(--bg-color-secondary) 50%, transparent);
+    }
+}

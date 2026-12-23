@@ -8,30 +8,30 @@ button.rowButton {
 }
 
 button.rowButtonPrimary {
-    color: $brand-primary;
+    color: var(--brand-primary);
 }
 
 button.rowButtonSuccess {
-    color: $brand-success;
+    color: var(--brand-success);
 }
 button.rowButtonSuccess:hover {
-    background-color: $brand-success;
+    background-color: var(--brand-success);
     color: white;
 }
 
 button.rowButtonWarning {
-    color: $brand-warning;
+    color: var(--brand-warning);
 }
 button.rowButtonWarning:hover {
-    background-color: $brand-warning;
+    background-color: var(--brand-warning);
     color: white;
 }
 
 button.rowButtonDanger {
-    color: $brand-danger;
+    color: var(--brand-danger);
 }
 button.rowButtonDanger:hover {
-    background-color: $brand-danger;
+    background-color: var(--brand-danger);
     color: white;
 }
 
@@ -43,7 +43,7 @@ div.rowbuttonspacer {
 // The button container is hidden normally, prepare basic style
 div.rowbuttoncontainer, div.rowbuttoncontainer-inline {
     .btn {
-        margin-right: $spacing-smaller;
+        margin-right: var(--spacing-smaller);
 
         &:last-child {
             margin-right: 0;
@@ -52,7 +52,7 @@ div.rowbuttoncontainer, div.rowbuttoncontainer-inline {
 }
 div.rowbuttoncontainer {
     display: none;
-    background-color: $bg-color;
+    background-color: var(--bg-color);
     padding-left: 2px;
     padding-right: 2px;
     position: absolute;
@@ -91,7 +91,7 @@ div.rowbuttoncontainer.grid-has-columnselector {
     .tr:not(:hover) > .td {
         div.rowbuttoncontainer-inline {
             .btn {
-                color: $datagrid2-inactive-inline-rowbutton-color;
+                color: var(--datagrid2-inactive-inline-rowbutton-color);
             }
         }
     }

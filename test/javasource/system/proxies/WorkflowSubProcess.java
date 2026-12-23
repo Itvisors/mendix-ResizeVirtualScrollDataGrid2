@@ -28,8 +28,10 @@ public class WorkflowSubProcess implements com.mendix.systemwideinterfaces.core.
 		EndTime("EndTime"),
 		State("State"),
 		Reason("Reason"),
+		SubProcessType("SubProcessType"),
 		WorkflowSubProcess_WorkflowSubProcessDefinition("System.WorkflowSubProcess_WorkflowSubProcessDefinition"),
-		WorkflowSubProcess_Workflow("System.WorkflowSubProcess_Workflow");
+		WorkflowSubProcess_Workflow("System.WorkflowSubProcess_Workflow"),
+		WorkflowSubProcess_ParentWorkflowSubProcess("System.WorkflowSubProcess_ParentWorkflowSubProcess");
 
 		private final java.lang.String metaName;
 
@@ -280,6 +282,51 @@ public class WorkflowSubProcess implements com.mendix.systemwideinterfaces.core.
 	}
 
 	/**
+	 * Get value of SubProcessType
+	 * @param subprocesstype
+	 */
+	public final system.proxies.WorkflowSubProcessType getSubProcessType()
+	{
+		return getSubProcessType(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of SubProcessType
+	 */
+	public final system.proxies.WorkflowSubProcessType getSubProcessType(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		Object obj = getMendixObject().getValue(context, MemberNames.SubProcessType.toString());
+		if (obj == null) {
+			return null;
+		}
+		return system.proxies.WorkflowSubProcessType.valueOf((java.lang.String) obj);
+	}
+
+	/**
+	 * Set value of SubProcessType
+	 * @param subprocesstype
+	 */
+	public final void setSubProcessType(system.proxies.WorkflowSubProcessType subprocesstype)
+	{
+		setSubProcessType(getContext(), subprocesstype);
+	}
+
+	/**
+	 * Set value of SubProcessType
+	 * @param context
+	 * @param subprocesstype
+	 */
+	public final void setSubProcessType(com.mendix.systemwideinterfaces.core.IContext context, system.proxies.WorkflowSubProcessType subprocesstype)
+	{
+		if (subprocesstype != null) {
+			getMendixObject().setValue(context, MemberNames.SubProcessType.toString(), subprocesstype.toString());
+		} else {
+			getMendixObject().setValue(context, MemberNames.SubProcessType.toString(), null);
+		}
+	}
+
+	/**
 	 * @throws com.mendix.core.CoreException
 	 * @return value of WorkflowSubProcess_WorkflowSubProcessDefinition
 	 */
@@ -370,6 +417,53 @@ public class WorkflowSubProcess implements com.mendix.systemwideinterfaces.core.
 			getMendixObject().setValue(context, MemberNames.WorkflowSubProcess_Workflow.toString(), null);
 		} else {
 			getMendixObject().setValue(context, MemberNames.WorkflowSubProcess_Workflow.toString(), workflowsubprocess_workflow.getMendixObject().getId());
+		}
+	}
+
+	/**
+	 * @throws com.mendix.core.CoreException
+	 * @return value of WorkflowSubProcess_ParentWorkflowSubProcess
+	 */
+	public final system.proxies.WorkflowSubProcess getWorkflowSubProcess_ParentWorkflowSubProcess() throws com.mendix.core.CoreException
+	{
+		return getWorkflowSubProcess_ParentWorkflowSubProcess(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of WorkflowSubProcess_ParentWorkflowSubProcess
+	 * @throws com.mendix.core.CoreException
+	 */
+	public final system.proxies.WorkflowSubProcess getWorkflowSubProcess_ParentWorkflowSubProcess(com.mendix.systemwideinterfaces.core.IContext context) throws com.mendix.core.CoreException
+	{
+		system.proxies.WorkflowSubProcess result = null;
+		com.mendix.systemwideinterfaces.core.IMendixIdentifier identifier = getMendixObject().getValue(context, MemberNames.WorkflowSubProcess_ParentWorkflowSubProcess.toString());
+		if (identifier != null) {
+			result = system.proxies.WorkflowSubProcess.load(context, identifier);
+		}
+		return result;
+	}
+
+	/**
+	 * Set value of WorkflowSubProcess_ParentWorkflowSubProcess
+	 * @param workflowsubprocess_parentworkflowsubprocess
+	 */
+	public final void setWorkflowSubProcess_ParentWorkflowSubProcess(system.proxies.WorkflowSubProcess workflowsubprocess_parentworkflowsubprocess)
+	{
+		setWorkflowSubProcess_ParentWorkflowSubProcess(getContext(), workflowsubprocess_parentworkflowsubprocess);
+	}
+
+	/**
+	 * Set value of WorkflowSubProcess_ParentWorkflowSubProcess
+	 * @param context
+	 * @param workflowsubprocess_parentworkflowsubprocess
+	 */
+	public final void setWorkflowSubProcess_ParentWorkflowSubProcess(com.mendix.systemwideinterfaces.core.IContext context, system.proxies.WorkflowSubProcess workflowsubprocess_parentworkflowsubprocess)
+	{
+		if (workflowsubprocess_parentworkflowsubprocess == null) {
+			getMendixObject().setValue(context, MemberNames.WorkflowSubProcess_ParentWorkflowSubProcess.toString(), null);
+		} else {
+			getMendixObject().setValue(context, MemberNames.WorkflowSubProcess_ParentWorkflowSubProcess.toString(), workflowsubprocess_parentworkflowsubprocess.getMendixObject().getId());
 		}
 	}
 

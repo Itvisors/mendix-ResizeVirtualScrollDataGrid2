@@ -6,8 +6,8 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_MetricStatus
 {
-	Success("924d1197-cf52-4603-8b4f-aac3a4500540"),
-	Error("954d62ae-0c80-4541-923e-c5f140d6ef13");
+	Success("675a3dfd-a4f9-4e6f-aa01-959acd84016e"),
+	Error("3bca4def-d4e0-4cc2-997d-244413ab74c2");
 
 	private final java.lang.String i18nCaptionKey;
 	

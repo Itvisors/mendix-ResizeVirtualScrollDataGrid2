@@ -6,10 +6,10 @@ package aiden_interfaces.proxies;
 
 public enum ENUM_Environment
 {
-	Development("5f9de3c2-b7b8-48cd-b0a1-413b773f0aa4"),
-	Test("f43bb9a2-7eff-4455-83c0-e404586ae22d"),
-	Acceptance("866cfe39-e173-463d-8897-8f8d81a7982b"),
-	Production("f8e71d9c-0dd4-42e1-bdca-345517961cc5");
+	Development("a5f8a9bc-18b3-4b69-ad5a-75c9e5e471f7"),
+	Test("da103c08-9a8c-4e81-9fb6-f00bf8e05548"),
+	Acceptance("98e7c22c-44c1-49a2-91f0-9eee2dcb62ec"),
+	Production("61c92bca-1dd5-4c34-a7ba-aa20d4e3d8ae");
 
 	private final java.lang.String i18nCaptionKey;
 	

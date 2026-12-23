@@ -48,7 +48,12 @@ public enum WorkflowEventType
 	NonInterruptingNotificationEventSubProcessStartExecuted("9eb6782f-a50d-44c6-aa97-405c719886f8"),
 	InterruptingNotificationEventSubProcessStartExecuted("ee312f08-3d13-4e0d-9349-44bc0fe52835"),
 	NonInterruptingNotificationEventExecuted("1b537ae6-3f98-4650-a507-bfdaa94d6503"),
-	InterruptingNotificationEventExecuted("36c775ce-15b9-4709-a030-5e1c98aa889c");
+	InterruptingNotificationEventExecuted("36c775ce-15b9-4709-a030-5e1c98aa889c"),
+	NonInterruptingTimerEventSubProcessStartExecuted("1446d8ea-58ef-4092-8b42-2613c5425cc2"),
+	InterruptingTimerEventSubProcessStartExecuted("9c0bd661-0c76-451c-936b-250617c88f81"),
+	AdHocSubProcessStarted("111820db-b8da-43d9-b71d-206acf604adc"),
+	AdHocSubProcessEnded("14b2d89c-d2e7-4b28-aea9-8614d3e71bb4"),
+	AdHocSubProcessCompletionConditionEvaluated("78da824f-e8a7-415b-912a-8b1f66d7628c");
 
 	private final java.lang.String i18nCaptionKey;
 	

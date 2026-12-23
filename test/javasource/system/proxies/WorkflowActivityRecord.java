@@ -38,6 +38,7 @@ public class WorkflowActivityRecord implements com.mendix.systemwideinterfaces.c
 		TaskRequiredUsers("TaskRequiredUsers"),
 		TaskKey("TaskKey"),
 		Reason("Reason"),
+		OwnedSubProcessKey("OwnedSubProcessKey"),
 		WorkflowActivityRecord_Actor("System.WorkflowActivityRecord_Actor"),
 		WorkflowActivityRecord_SubWorkflow("System.WorkflowActivityRecord_SubWorkflow"),
 		WorkflowActivityRecord_UserTask("System.WorkflowActivityRecord_UserTask"),
@@ -771,6 +772,42 @@ public class WorkflowActivityRecord implements com.mendix.systemwideinterfaces.c
 	public final void setReason(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String reason)
 	{
 		getMendixObject().setValue(context, MemberNames.Reason.toString(), reason);
+	}
+
+	/**
+	 * @return value of OwnedSubProcessKey
+	 */
+	public final java.lang.String getOwnedSubProcessKey()
+	{
+		return getOwnedSubProcessKey(getContext());
+	}
+
+	/**
+	 * @param context
+	 * @return value of OwnedSubProcessKey
+	 */
+	public final java.lang.String getOwnedSubProcessKey(com.mendix.systemwideinterfaces.core.IContext context)
+	{
+		return (java.lang.String) getMendixObject().getValue(context, MemberNames.OwnedSubProcessKey.toString());
+	}
+
+	/**
+	 * Set value of OwnedSubProcessKey
+	 * @param ownedsubprocesskey
+	 */
+	public final void setOwnedSubProcessKey(java.lang.String ownedsubprocesskey)
+	{
+		setOwnedSubProcessKey(getContext(), ownedsubprocesskey);
+	}
+
+	/**
+	 * Set value of OwnedSubProcessKey
+	 * @param context
+	 * @param ownedsubprocesskey
+	 */
+	public final void setOwnedSubProcessKey(com.mendix.systemwideinterfaces.core.IContext context, java.lang.String ownedsubprocesskey)
+	{
+		getMendixObject().setValue(context, MemberNames.OwnedSubProcessKey.toString(), ownedsubprocesskey);
 	}
 
 	/**

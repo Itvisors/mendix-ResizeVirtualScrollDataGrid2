@@ -27,7 +27,11 @@ public enum WorkflowActivityType
 	AIAgentTask("2fa288dd-aaf1-4657-ac4f-4aab201333b8"),
 	InterruptingNotificationEventSubProcessStart("54486bf1-eac4-471c-8227-6c28006dfffa"),
 	NonInterruptingNotificationEvent("0942261d-746b-49f1-bcfe-89370411f3b7"),
-	InterruptingNotificationEvent("8115b043-b231-4070-bcad-05ffbe759046");
+	InterruptingNotificationEvent("8115b043-b231-4070-bcad-05ffbe759046"),
+	NonInterruptingTimerEventSubProcessStart("6611f87b-1aa6-41c7-9d25-3d424fd82e0f"),
+	InterruptingTimerEventSubProcessStart("8b1cc3bf-67aa-4819-a003-f6c6c267e9c3"),
+	AdHocSubProcess("d2a419d0-6d08-4923-b405-e48173fd9126"),
+	EndOfPath("3517a0ee-ee92-4fae-8b14-9d05db42ae61");
 
 	private final java.lang.String i18nCaptionKey;
 	

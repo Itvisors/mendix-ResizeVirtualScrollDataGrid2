@@ -36,6 +36,42 @@
       "name": "JSON View Lite widget",
       "version": "3.0.0",
       "appStoreVersionGuid": "6d29a911-b64c-4e1f-871b-a3d9044045ce"
+    },
+    {
+      "sha-256": "d0fd452236dfeaa4dc7be4f5657d7550ba7f336a1d9656e211a6e809e85089e7",
+      "name": "Popup\u002B",
+      "version": "1.0.0",
+      "appStoreVersionGuid": "2681ae0c-ef24-444a-be63-8ea612bd9fc8"
+    },
+    {
+      "sha-256": "2a73f9c9b3a434f9c5e1f68d664665fb604cc5deadfcfcb3efc6f08b44291fa6",
+      "name": "Code Canvas",
+      "version": "1.0.0",
+      "appStoreVersionGuid": "01a90adf-1660-4353-87be-d10d6768aa09"
+    },
+    {
+      "sha-256": "f75f751a91fd846e701d8eb0d9138aff78a7b1a4b3b9597336c47c5469352ce3",
+      "name": "Combo box",
+      "version": "2.11.1",
+      "appStoreVersionGuid": "6fd30732-5321-4b8c-b862-f05996d1a86b"
+    },
+    {
+      "sha-256": "aa28ca703f63b0da58abae3cc33337c0e16bbd336d65f782d03000521320b63c",
+      "name": "Image",
+      "version": "1.6.2",
+      "appStoreVersionGuid": "e78f3b63-f200-4726-acac-98e1383dac81"
+    },
+    {
+      "sha-256": "9761cde13e589b0a9b6c4f99d1d6abaf9c8faad2d1ff2a73149ac30b45dbb537",
+      "name": "HTML Element",
+      "version": "1.2.15",
+      "appStoreVersionGuid": "e110f497-12bc-4ba7-a960-de0c0fd2df36"
+    },
+    {
+      "sha-256": "be9c8cea06b0faee7dc52763b1cc86efe612cd391751e76814186a2e93e286cb",
+      "name": "Pop-up Menu",
+      "version": "4.4.0",
+      "appStoreVersionGuid": "2fc89030-f8e1-4b20-bd18-28e7d0856898"
     }
   ]
 }
